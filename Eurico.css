@@ -1,0 +1,35 @@
+div{
+	font-family: Merriweather;
+	background-color: grey;
+	padding: 25px 50px 50x 100px;
+}
+#p3{
+	margin-right: 250px;
+	margin-left: 250px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+#p2{
+	font-family: Arial, Helvetica, sans-serif;
+	padding:225px 150px 120x 350px;
+	background-color: blue;
+	padding-bottom:25px;
+	padding-top:25px;
+}
+#p1{
+	font-family: Arial, Helvetica, sans-serif;
+}
+h2{
+	background-color: yellow;
+	padding-top:50px;
+	padding-bottom:50px;
+	padding-bottom:50px;
+}
+.abtme{
+	background-color: green;
+}
+html{
+	background-image:
+}
+body{
+	border-collapse: collapse;
+}
